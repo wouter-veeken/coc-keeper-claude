@@ -1,0 +1,294 @@
+Starting server with Config HP="127.0.0.1:58726"|T="28800000"|R="false"|L="info"
+time="2026-04-22T20:59:47+02:00" level=info msg="Creating root@localhost superuser"
+time="2026-04-22T20:59:47+02:00" level=info msg="Server ready. Accepting connections."
+time="2026-04-22T20:59:47+02:00" level=warning msg="secure_file_priv is set to \"\", which is insecure."
+time="2026-04-22T20:59:47+02:00" level=warning msg="Any user with GRANT FILE privileges will be able to read any file which the sql-server process can read."
+time="2026-04-22T20:59:47+02:00" level=warning msg="Please consider restarting the server with secure_file_priv set to a safe (or non-existent) directory."
+time="2026-04-22T20:59:48+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=1
+time="2026-04-22T20:59:48+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:58731: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 1"
+time="2026-04-22T20:59:48+02:00" level=info msg=ConnectionClosed connectionID=1
+time="2026-04-22T21:29:23+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=2
+time="2026-04-22T21:29:23+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:58981: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 2"
+time="2026-04-22T21:29:23+02:00" level=info msg=ConnectionClosed connectionID=2
+time="2026-04-22T21:29:23+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=3
+time="2026-04-22T21:29:23+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=4
+time="2026-04-22T21:29:23+02:00" level=info msg=ConnectionClosed connectionID=3
+time="2026-04-22T21:29:23+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:23.4516728 +0200 CEST m=+1776.102939801" connectionDb=finger_biter connectionID=4 error="table not found: config" queryTime="2026-04-22 21:29:23.4538177 +0200 CEST m=+1776.105084701"
+time="2026-04-22T21:29:23+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:23.4516728 +0200 CEST m=+1776.102939801" connectionDb=finger_biter connectionID=4 error="Duplicate key name 'idx_issues_issue_type'" queryTime="2026-04-22 21:29:23.520558 +0200 CEST m=+1776.171825001"
+time="2026-04-22T21:29:23+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:23.4516728 +0200 CEST m=+1776.102939801" connectionDb=finger_biter connectionID=4 error="foreign key `fk_dep_depends_on` was not found on the table `dependencies`" queryTime="2026-04-22 21:29:23.5207124 +0200 CEST m=+1776.171979401"
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=4
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=5
+time="2026-04-22T21:29:24+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:58985: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 5"
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=5
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=6
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=7
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=6
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=7
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=8
+time="2026-04-22T21:29:24+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:58988: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 8"
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=8
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=9
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=10
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=9
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=10
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=11
+time="2026-04-22T21:29:24+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:58991: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 11"
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=11
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=12
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=13
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=12
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=13
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=14
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=14
+time="2026-04-22T21:29:24+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=15
+time="2026-04-22T21:29:24+02:00" level=info msg=ConnectionClosed connectionID=15
+time="2026-04-22T21:29:26+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=16
+time="2026-04-22T21:29:26+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:58996: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 16"
+time="2026-04-22T21:29:26+02:00" level=info msg=ConnectionClosed connectionID=16
+time="2026-04-22T21:29:26+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=17
+time="2026-04-22T21:29:26+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=18
+time="2026-04-22T21:29:26+02:00" level=info msg=ConnectionClosed connectionID=17
+time="2026-04-22T21:29:27+02:00" level=info msg=ConnectionClosed connectionID=18
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=19
+time="2026-04-22T21:29:37+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59000: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 19"
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=19
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=20
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=21
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=20
+time="2026-04-22T21:29:37+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:37.0842543 +0200 CEST m=+1789.735521301" connectionDb=finger_biter connectionID=21 error="nothing to commit" queryTime="2026-04-22 21:29:37.0883867 +0200 CEST m=+1789.739653701"
+time="2026-04-22T21:29:37+02:00" level=error msg="Error reading packet from client 21 (127.0.0.1:59002): read tcp 127.0.0.1:58726->127.0.0.1:59002: wsarecv: An existing connection was forcibly closed by the remote host.\nio.ReadFull(header size) failed"
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=21
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=22
+time="2026-04-22T21:29:37+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59003: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 22"
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=22
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=23
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=24
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=23
+time="2026-04-22T21:29:37+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:37.4200598 +0200 CEST m=+1790.071326801" connectionDb=finger_biter connectionID=24 error="nothing to commit" queryTime="2026-04-22 21:29:37.4274343 +0200 CEST m=+1790.078701301"
+time="2026-04-22T21:29:37+02:00" level=error msg="Error reading packet from client 24 (127.0.0.1:59005): read tcp 127.0.0.1:58726->127.0.0.1:59005: wsarecv: An existing connection was forcibly closed by the remote host.\nio.ReadFull(header size) failed"
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=24
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=25
+time="2026-04-22T21:29:37+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59007: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 25"
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=25
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=26
+time="2026-04-22T21:29:37+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=27
+time="2026-04-22T21:29:37+02:00" level=info msg=ConnectionClosed connectionID=26
+time="2026-04-22T21:29:37+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:37.8179625 +0200 CEST m=+1790.469229501" connectionDb=finger_biter connectionID=27 error="nothing to commit" queryTime="2026-04-22 21:29:37.8221817 +0200 CEST m=+1790.473448701"
+time="2026-04-22T21:29:38+02:00" level=error msg="Error reading packet from client 27 (127.0.0.1:59009): read tcp 127.0.0.1:58726->127.0.0.1:59009: wsarecv: An existing connection was forcibly closed by the remote host.\nio.ReadFull(header size) failed"
+time="2026-04-22T21:29:38+02:00" level=info msg=ConnectionClosed connectionID=27
+time="2026-04-22T21:29:38+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=28
+time="2026-04-22T21:29:38+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59011: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 28"
+time="2026-04-22T21:29:38+02:00" level=info msg=ConnectionClosed connectionID=28
+time="2026-04-22T21:29:38+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=29
+time="2026-04-22T21:29:38+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=30
+time="2026-04-22T21:29:38+02:00" level=info msg=ConnectionClosed connectionID=29
+time="2026-04-22T21:29:38+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:38.2202271 +0200 CEST m=+1790.871494101" connectionDb=finger_biter connectionID=30 error="nothing to commit" queryTime="2026-04-22 21:29:38.2242208 +0200 CEST m=+1790.875487801"
+time="2026-04-22T21:29:38+02:00" level=error msg="Error reading packet from client 30 (127.0.0.1:59013): read tcp 127.0.0.1:58726->127.0.0.1:59013: wsarecv: An existing connection was forcibly closed by the remote host.\nio.ReadFull(header size) failed"
+time="2026-04-22T21:29:38+02:00" level=info msg=ConnectionClosed connectionID=30
+time="2026-04-22T21:29:48+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=31
+time="2026-04-22T21:29:48+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59014: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 31"
+time="2026-04-22T21:29:48+02:00" level=info msg=ConnectionClosed connectionID=31
+time="2026-04-22T21:29:48+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=32
+time="2026-04-22T21:29:48+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=33
+time="2026-04-22T21:29:48+02:00" level=info msg=ConnectionClosed connectionID=32
+time="2026-04-22T21:29:48+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:48.154048 +0200 CEST m=+1800.805315001" connectionDb=finger_biter connectionID=33 error="nothing to commit" queryTime="2026-04-22 21:29:48.1655135 +0200 CEST m=+1800.816780501"
+time="2026-04-22T21:29:48+02:00" level=info msg=ConnectionClosed connectionID=33
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=34
+time="2026-04-22T21:29:57+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59018: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 34"
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=34
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=35
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=36
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=35
+time="2026-04-22T21:29:57+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:57.0867978 +0200 CEST m=+1809.738064801" connectionDb=finger_biter connectionID=36 error="nothing to commit" queryTime="2026-04-22 21:29:57.0987299 +0200 CEST m=+1809.749996901"
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=36
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=37
+time="2026-04-22T21:29:57+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59022: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 37"
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=37
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=38
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=39
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=38
+time="2026-04-22T21:29:57+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:57.5336682 +0200 CEST m=+1810.184935201" connectionDb=finger_biter connectionID=39 error="nothing to commit" queryTime="2026-04-22 21:29:57.5407728 +0200 CEST m=+1810.192039801"
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=39
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=40
+time="2026-04-22T21:29:57+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59025: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 40"
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=40
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=41
+time="2026-04-22T21:29:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=42
+time="2026-04-22T21:29:57+02:00" level=info msg=ConnectionClosed connectionID=41
+time="2026-04-22T21:29:57+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:57.9793555 +0200 CEST m=+1810.630622501" connectionDb=finger_biter connectionID=42 error="nothing to commit" queryTime="2026-04-22 21:29:57.9832718 +0200 CEST m=+1810.634538801"
+time="2026-04-22T21:29:58+02:00" level=info msg=ConnectionClosed connectionID=42
+time="2026-04-22T21:29:58+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=43
+time="2026-04-22T21:29:58+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59029: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 43"
+time="2026-04-22T21:29:58+02:00" level=info msg=ConnectionClosed connectionID=43
+time="2026-04-22T21:29:58+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=44
+time="2026-04-22T21:29:58+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=45
+time="2026-04-22T21:29:58+02:00" level=info msg=ConnectionClosed connectionID=44
+time="2026-04-22T21:29:58+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:29:58.4179859 +0200 CEST m=+1811.069252901" connectionDb=finger_biter connectionID=45 error="nothing to commit" queryTime="2026-04-22 21:29:58.4219641 +0200 CEST m=+1811.073231101"
+time="2026-04-22T21:29:58+02:00" level=info msg=ConnectionClosed connectionID=45
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=46
+time="2026-04-22T21:30:04+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59032: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 46"
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=46
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=47
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=48
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=47
+time="2026-04-22T21:30:04+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:30:04.1357402 +0200 CEST m=+1816.787007201" connectionDb=finger_biter connectionID=48 error="nothing to commit" queryTime="2026-04-22 21:30:04.1429428 +0200 CEST m=+1816.794209801"
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=48
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=49
+time="2026-04-22T21:30:04+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59036: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 49"
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=49
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=50
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=51
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=50
+time="2026-04-22T21:30:04+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:30:04.5154861 +0200 CEST m=+1817.166753101" connectionDb=finger_biter connectionID=51 error="nothing to commit" queryTime="2026-04-22 21:30:04.5193512 +0200 CEST m=+1817.170618201"
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=51
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=52
+time="2026-04-22T21:30:04+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59039: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 52"
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=52
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=53
+time="2026-04-22T21:30:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=54
+time="2026-04-22T21:30:04+02:00" level=info msg=ConnectionClosed connectionID=53
+time="2026-04-22T21:30:04+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:30:04.8888403 +0200 CEST m=+1817.540107301" connectionDb=finger_biter connectionID=54 error="nothing to commit" queryTime="2026-04-22 21:30:04.8925757 +0200 CEST m=+1817.543842701"
+time="2026-04-22T21:30:05+02:00" level=info msg=ConnectionClosed connectionID=54
+time="2026-04-22T21:30:05+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=55
+time="2026-04-22T21:30:05+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59042: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 55"
+time="2026-04-22T21:30:05+02:00" level=info msg=ConnectionClosed connectionID=55
+time="2026-04-22T21:30:05+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=56
+time="2026-04-22T21:30:05+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=57
+time="2026-04-22T21:30:05+02:00" level=info msg=ConnectionClosed connectionID=56
+time="2026-04-22T21:30:05+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:30:05.2287729 +0200 CEST m=+1817.880039901" connectionDb=finger_biter connectionID=57 error="nothing to commit" queryTime="2026-04-22 21:30:05.2352417 +0200 CEST m=+1817.886508701"
+time="2026-04-22T21:30:05+02:00" level=info msg=ConnectionClosed connectionID=57
+time="2026-04-22T21:30:08+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=58
+time="2026-04-22T21:30:08+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59046: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 58"
+time="2026-04-22T21:30:08+02:00" level=info msg=ConnectionClosed connectionID=58
+time="2026-04-22T21:30:08+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=59
+time="2026-04-22T21:30:08+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=60
+time="2026-04-22T21:30:08+02:00" level=info msg=ConnectionClosed connectionID=59
+time="2026-04-22T21:30:08+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:30:08.5271701 +0200 CEST m=+1821.178437101" connectionDb=finger_biter connectionID=60 error="nothing to commit" queryTime="2026-04-22 21:30:08.5340236 +0200 CEST m=+1821.185290601"
+time="2026-04-22T21:30:08+02:00" level=info msg=ConnectionClosed connectionID=60
+time="2026-04-22T21:30:16+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=61
+time="2026-04-22T21:30:16+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59050: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 61"
+time="2026-04-22T21:30:16+02:00" level=info msg=ConnectionClosed connectionID=61
+time="2026-04-22T21:30:16+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=62
+time="2026-04-22T21:30:16+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=63
+time="2026-04-22T21:30:16+02:00" level=info msg=ConnectionClosed connectionID=62
+time="2026-04-22T21:30:16+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:30:16.589657 +0200 CEST m=+1829.240924001" connectionDb=finger_biter connectionID=63 error="nothing to commit" queryTime="2026-04-22 21:30:16.597192 +0200 CEST m=+1829.248459001"
+time="2026-04-22T21:30:16+02:00" level=info msg=ConnectionClosed connectionID=63
+time="2026-04-22T21:31:14+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=64
+time="2026-04-22T21:31:14+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59057: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 64"
+time="2026-04-22T21:31:14+02:00" level=info msg=ConnectionClosed connectionID=64
+time="2026-04-22T21:31:14+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=65
+time="2026-04-22T21:31:14+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=66
+time="2026-04-22T21:31:14+02:00" level=info msg=ConnectionClosed connectionID=65
+time="2026-04-22T21:31:14+02:00" level=info msg=ConnectionClosed connectionID=66
+time="2026-04-22T21:31:14+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=67
+time="2026-04-22T21:31:14+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59060: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 67"
+time="2026-04-22T21:31:14+02:00" level=info msg=ConnectionClosed connectionID=67
+time="2026-04-22T21:31:14+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=68
+time="2026-04-22T21:31:14+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=69
+time="2026-04-22T21:31:14+02:00" level=info msg=ConnectionClosed connectionID=68
+time="2026-04-22T21:31:14+02:00" level=info msg=ConnectionClosed connectionID=69
+time="2026-04-22T21:38:55+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=70
+time="2026-04-22T21:38:55+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59076: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 70"
+time="2026-04-22T21:38:55+02:00" level=info msg=ConnectionClosed connectionID=70
+time="2026-04-22T21:38:55+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=71
+time="2026-04-22T21:38:55+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=72
+time="2026-04-22T21:38:55+02:00" level=info msg=ConnectionClosed connectionID=71
+time="2026-04-22T21:38:55+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:38:55.0325094 +0200 CEST m=+2347.683776401" connectionDb=finger_biter connectionID=72 error="nothing to commit" queryTime="2026-04-22 21:38:55.0453199 +0200 CEST m=+2347.696586901"
+time="2026-04-22T21:38:55+02:00" level=info msg=ConnectionClosed connectionID=72
+time="2026-04-22T21:38:55+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=73
+time="2026-04-22T21:38:55+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59080: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 73"
+time="2026-04-22T21:38:55+02:00" level=info msg=ConnectionClosed connectionID=73
+time="2026-04-22T21:38:55+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=74
+time="2026-04-22T21:38:55+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=75
+time="2026-04-22T21:38:55+02:00" level=info msg=ConnectionClosed connectionID=74
+time="2026-04-22T21:38:55+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:38:55.5285732 +0200 CEST m=+2348.179840201" connectionDb=finger_biter connectionID=75 error="nothing to commit" queryTime="2026-04-22 21:38:55.5364839 +0200 CEST m=+2348.187750901"
+time="2026-04-22T21:38:55+02:00" level=info msg=ConnectionClosed connectionID=75
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=76
+time="2026-04-22T21:38:56+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59083: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 76"
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=76
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=77
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=78
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=77
+time="2026-04-22T21:38:56+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:38:56.0032901 +0200 CEST m=+2348.654557101" connectionDb=finger_biter connectionID=78 error="nothing to commit" queryTime="2026-04-22 21:38:56.0102117 +0200 CEST m=+2348.661478701"
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=78
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=79
+time="2026-04-22T21:38:56+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59087: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 79"
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=79
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=80
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=81
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=80
+time="2026-04-22T21:38:56+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:38:56.4128732 +0200 CEST m=+2349.064140201" connectionDb=finger_biter connectionID=81 error="nothing to commit" queryTime="2026-04-22 21:38:56.419639 +0200 CEST m=+2349.070906001"
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=81
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=82
+time="2026-04-22T21:38:56+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59090: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 82"
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=82
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=83
+time="2026-04-22T21:38:56+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=84
+time="2026-04-22T21:38:56+02:00" level=info msg=ConnectionClosed connectionID=83
+time="2026-04-22T21:38:56+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:38:56.9222067 +0200 CEST m=+2349.573473701" connectionDb=finger_biter connectionID=84 error="nothing to commit" queryTime="2026-04-22 21:38:56.9369877 +0200 CEST m=+2349.588254701"
+time="2026-04-22T21:38:57+02:00" level=info msg=ConnectionClosed connectionID=84
+time="2026-04-22T21:38:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=85
+time="2026-04-22T21:38:57+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59094: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 85"
+time="2026-04-22T21:38:57+02:00" level=info msg=ConnectionClosed connectionID=85
+time="2026-04-22T21:38:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=86
+time="2026-04-22T21:38:57+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=87
+time="2026-04-22T21:38:57+02:00" level=info msg=ConnectionClosed connectionID=86
+time="2026-04-22T21:38:57+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:38:57.2779192 +0200 CEST m=+2349.929186201" connectionDb=finger_biter connectionID=87 error="nothing to commit" queryTime="2026-04-22 21:38:57.2822426 +0200 CEST m=+2349.933509601"
+time="2026-04-22T21:38:57+02:00" level=info msg=ConnectionClosed connectionID=87
+time="2026-04-22T21:39:01+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=88
+time="2026-04-22T21:39:01+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59097: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 88"
+time="2026-04-22T21:39:01+02:00" level=info msg=ConnectionClosed connectionID=88
+time="2026-04-22T21:39:01+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=89
+time="2026-04-22T21:39:01+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=90
+time="2026-04-22T21:39:01+02:00" level=info msg=ConnectionClosed connectionID=89
+time="2026-04-22T21:39:01+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:39:01.5857718 +0200 CEST m=+2354.237038801" connectionDb=finger_biter connectionID=90 error="nothing to commit" queryTime="2026-04-22 21:39:01.5981636 +0200 CEST m=+2354.249430601"
+time="2026-04-22T21:39:01+02:00" level=info msg=ConnectionClosed connectionID=90
+time="2026-04-22T21:39:02+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=91
+time="2026-04-22T21:39:02+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59100: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 91"
+time="2026-04-22T21:39:02+02:00" level=info msg=ConnectionClosed connectionID=91
+time="2026-04-22T21:39:02+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=92
+time="2026-04-22T21:39:02+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=93
+time="2026-04-22T21:39:02+02:00" level=info msg=ConnectionClosed connectionID=92
+time="2026-04-22T21:39:02+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:39:02.0061551 +0200 CEST m=+2354.657422101" connectionDb=finger_biter connectionID=93 error="nothing to commit" queryTime="2026-04-22 21:39:02.0109941 +0200 CEST m=+2354.662261101"
+time="2026-04-22T21:39:02+02:00" level=info msg=ConnectionClosed connectionID=93
+time="2026-04-22T21:39:05+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=94
+time="2026-04-22T21:39:05+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59104: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 94"
+time="2026-04-22T21:39:05+02:00" level=info msg=ConnectionClosed connectionID=94
+time="2026-04-22T21:39:05+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=95
+time="2026-04-22T21:39:05+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=96
+time="2026-04-22T21:39:05+02:00" level=info msg=ConnectionClosed connectionID=95
+time="2026-04-22T21:39:05+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:39:05.7093282 +0200 CEST m=+2358.360595201" connectionDb=finger_biter connectionID=96 error="nothing to commit" queryTime="2026-04-22 21:39:05.720743 +0200 CEST m=+2358.372010001"
+time="2026-04-22T21:39:05+02:00" level=info msg=ConnectionClosed connectionID=96
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=97
+time="2026-04-22T21:39:06+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59108: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 97"
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=97
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=98
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=99
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=98
+time="2026-04-22T21:39:06+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:39:06.0594046 +0200 CEST m=+2358.710671601" connectionDb=finger_biter connectionID=99 error="nothing to commit" queryTime="2026-04-22 21:39:06.063201 +0200 CEST m=+2358.714468001"
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=99
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=100
+time="2026-04-22T21:39:06+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59111: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 100"
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=100
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=101
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=102
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=101
+time="2026-04-22T21:39:06+02:00" level=warning msg="error running query" connectTime="2026-04-22 21:39:06.4589542 +0200 CEST m=+2359.110221201" connectionDb=finger_biter connectionID=102 error="nothing to commit" queryTime="2026-04-22 21:39:06.4626638 +0200 CEST m=+2359.113930801"
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=102
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=103
+time="2026-04-22T21:39:06+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:59114: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 103"
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=103
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=104
+time="2026-04-22T21:39:06+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=105
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=104
+time="2026-04-22T21:39:06+02:00" level=info msg=ConnectionClosed connectionID=105
+time="2026-04-22T21:39:48+02:00" level=info msg="Server closing listener. No longer accepting connections."
+time="2026-04-22T21:39:48+02:00" level=info msg="stats stopped: context canceled"
+Starting server with Config HP="127.0.0.1:58726"|T="28800000"|R="false"|L="info"
+time="2026-05-03T12:09:04+02:00" level=info msg="Server ready. Accepting connections."
+time="2026-05-03T12:09:04+02:00" level=warning msg="secure_file_priv is set to \"\", which is insecure."
+time="2026-05-03T12:09:04+02:00" level=warning msg="Any user with GRANT FILE privileges will be able to read any file which the sql-server process can read."
+time="2026-05-03T12:09:04+02:00" level=warning msg="Please consider restarting the server with secure_file_priv set to a safe (or non-existent) directory."
+time="2026-05-03T12:09:04+02:00" level=info msg=NewConnection DisableClientMultiStatements=false connectionID=1
+time="2026-05-03T12:09:04+02:00" level=error msg="Cannot send HandshakeV10 packet: write tcp 127.0.0.1:58726->127.0.0.1:51032: wsasend: An established connection was aborted by the software in your host machine.\nWrite(packet) failed\nconn 1"
+time="2026-05-03T12:09:04+02:00" level=info msg=ConnectionClosed connectionID=1
